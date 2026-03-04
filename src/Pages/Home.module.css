@@ -1,0 +1,30 @@
+.callButtonContainer {
+  margin-bottom: 1.5rem;
+}
+
+.callButton {
+  width: 10rem;
+  height: 10rem;
+  border-radius: 50%;
+  border: none;
+  background-image: var(--button-gradient);
+  color: var(--button-primary-text);
+  font-size: 3rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  transition: all 0.3s ease;
+}
+
+.callButton:hover {
+  transform: scale(1.1);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+}
+
+.callButtonLabel {
+  color: var(--text-primary);
+  font-size: 1.25rem;
+  margin-bottom: 3rem;
+}

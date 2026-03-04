@@ -1,0 +1,129 @@
+.testContainer {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  background: var(--bg-gradient);
+  color: var(--text-primary);
+  font-family: "Poppins", sans-serif;
+}
+
+.progressBarContainer {
+  width: 100%;
+  max-width: 600px;
+  height: 8px;
+  background-color: var(--bg-feature-card);
+  border-radius: 4px;
+  overflow: hidden;
+  position: absolute;
+  top: 40px;
+  border: 1px solid var(--border-color);
+}
+
+.progressBar {
+  height: 100%;
+  background-image: var(--button-gradient);
+  border-radius: 4px;
+}
+
+.questionContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  width: 100%;
+  max-width: 700px;
+}
+
+.questionHeader {
+  font-size: 1.5rem;
+  color: var(--text-secondary);
+  margin-bottom: 1rem;
+}
+
+.questionText {
+  font-size: clamp(1.5rem, 5vw, 2.5rem);
+  font-weight: 600;
+  margin-bottom: 3rem;
+  min-height: 150px; /* Prevents layout shift */
+}
+
+.optionsGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  width: 100%;
+  max-width: 600px;
+}
+
+.optionButton {
+  padding: 1.25rem;
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  background-color: var(--bg-feature-card);
+  /* backdrop-filter: blur(10px); */
+  color: var(--text-primary);
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.optionButton:hover {
+  background-color: var(--button-primary-bg);
+  color: var(--button-primary-text);
+  border-color: transparent;
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.skipContainer {
+  position: absolute;
+  bottom: 40px;
+}
+
+.skipButton {
+  position: relative;
+  padding: 0.75rem 1.5rem;
+  background-color: var(--bg-feature-card);
+  border: 1px solid var(--border-color);
+  border-radius: 99px;
+  color: var(--text-secondary);
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  min-width: 150px;
+  text-align: center;
+}
+
+.skipButton:disabled {
+  cursor: not-allowed;
+  color: var(--text-secondary);
+  opacity: 0.7;
+}
+
+.skipButton:not(:disabled):hover {
+  background-color: var(--bg-chatbot-messages);
+  color: var(--text-primary);
+}
+
+.timerSvg {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 120%; /* Slightly larger than button */
+  height: 180%;
+  transform: translate(-50%, -50%) rotate(-90deg);
+  pointer-events: none;
+}
+
+.timerCircle {
+  fill: transparent;
+  stroke: var(--button-primary-bg);
+  stroke-width: 4;
+  stroke-linecap: round;
+  stroke-dasharray: 283; /* Circumference of a circle with r=45 */
+}

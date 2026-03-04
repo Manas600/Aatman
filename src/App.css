@@ -1,0 +1,80 @@
+/* Basic Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* === Light Theme Palette (Pastel & Easy on the Eyes) === */
+body[data-theme="light"] {
+  --header-height: 90px;
+  --bg-panel: rgba(255, 255, 255, 0.9);
+  --bg-gradient: linear-gradient(135deg, #e9e1f0, #fbe4ea, #ddf5fa);
+  --text-primary: #585063;
+  --text-secondary: #7a7187;
+  --text-inverted: #ffffff;
+  --border-color: rgba(88, 80, 99, 0.2);
+  --bg-feature-card: rgba(255, 255, 255, 0.5);
+  --bg-modal: #ffffff;
+  --button-primary-bg: #bca8d6;
+  --button-primary-text: #ffffff;
+  --button-secondary-text: #585063;
+  --button-gradient: linear-gradient(135deg, #bca8d6, #ff6b6b);
+  --breathing-circle-bg: rgba(188, 168, 214, 0.7);
+  /* New Chat & Calendar Variables */
+  --bg-chatbot-header: #ffffff;
+  --bg-chatbot-messages: #f8f7fa;
+  --bg-ai-message: #eaeaf1;
+  --bg-user-message: #bca8d6;
+  --bg-calendar: #ffffff;
+  --bg-calendar-tile-active: #bca8d6;
+}
+
+/* === Dark Theme Palette (Calm Aurora) === */
+body[data-theme="dark"] {
+  --header-height: 90px;
+  --bg-panel: rgba(30, 13, 27, 0.9);
+  --bg-gradient: radial-gradient(circle, #4a2f58, #23224c);
+  --text-primary: #eaeaea;
+  --text-secondary: #b0a8b9;
+  --text-inverted: #1e1b2f;
+  --border-color: rgba(255, 255, 255, 0.2);
+  --bg-feature-card: rgba(255, 255, 255, 0.1);
+  --bg-modal: rgba(30, 27, 47, 0.7);
+  --button-primary-bg: #c084fc;
+  --button-primary-text: #1e1b2f;
+  --button-secondary-text: #eaeaea;
+  --button-gradient: linear-gradient(135deg, #a855f7, #d946ef);
+  --breathing-circle-bg: rgba(192, 132, 252, 0.3);
+  /* New Chat & Calendar Variables */
+  --bg-chatbot-header: rgba(255, 255, 255, 0.05);
+  --bg-chatbot-messages: transparent;
+  --bg-ai-message: rgba(255, 255, 255, 0.15);
+  --bg-user-message: linear-gradient(135deg, #8b5cf6, #c026d3);
+  --bg-calendar: #1e1b2f;
+  --bg-calendar-tile-active: linear-gradient(135deg, #a855f7, #d946ef);
+}
+
+/* Global Styles using CSS Variables */
+body {
+  font-family: "Poppins", sans-serif;
+  color: var(--text-primary);
+  background: var(--bg-gradient);
+  background-attachment: fixed;
+  transition: background 0.5s ease;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Breathing Animation Keyframes */
+@keyframes pulse {
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 0.8;
+  }
+  50% {
+    transform: scale(1.1);
+    opacity: 1;
+  }
+}
